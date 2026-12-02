@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "seeinv",
+  "version": "1.0.0",
+  "name": "seeinv",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.seeinv.SeeinvMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
